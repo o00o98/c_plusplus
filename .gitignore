@@ -1,0 +1,12 @@
+# Visual Studio build folders 
+[xX]64/ 
+Debug/ 
+Release/ 
+*.user 
+*.suo 
+*.obj 
+*.exe 
+*.ilk 
+*.pdb 
+*.log 
+*.tlog/ 
